@@ -9,11 +9,6 @@ I build and learn across web development, from front-end interfaces to back-end 
 - **Back end:** Node.js, Express, Django, Flask, Ruby on Rails
 - **Data & tools:** PostgreSQL, MongoDB, Redis, Docker, Git, Selenium
 
-## Get in touch
-
-- **Email:** [icjfuncion@gmail.com](mailto:icjfuncion@gmail.com)
-- **Twitter:** [@god_speed_23](https://twitter.com/god_speed_23)
-
 ---
 
-*Thanks for stopping by!* 
+*Thanks for stopping by!*
